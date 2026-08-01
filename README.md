@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/nandubodra/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0258-add-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/0258-add-digits) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/nandubodra/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3945-digit-frequency-score](https://github.com/nandubodra/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## String
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/nandubodra/leetcode-solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/nandubodra/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Binary Search
 |  |
 | ------- |

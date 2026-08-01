@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nandubodra/leetcode-solutions/tree/master/0001-two-sum) |
 | [3945-digit-frequency-score](https://github.com/nandubodra/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Simulation
 |  |
@@ -37,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/0258-add-digits) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/nandubodra/leetcode-solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->

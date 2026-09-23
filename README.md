@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/nandubodra/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0258-add-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/0258-add-digits) |
+| [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
 | [0836-rectangle-overlap](https://github.com/nandubodra/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/nandubodra/leetcode-solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
@@ -121,4 +122,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/nandubodra/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->

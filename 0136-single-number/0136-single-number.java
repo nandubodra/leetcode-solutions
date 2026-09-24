@@ -1,0 +1,26 @@
+class Solution {
+    public int singleNumber(int[] nums) {
+        Arrays.sort(nums);
+
+        for (int i = 0; i < nums.length - 1; i += 2) {
+            if (nums[i] != nums[i + 1]) {
+                return nums[i];
+            }
+        }
+
+        return nums[nums.length - 1];
+    }
+} 
+
+// Ye bhi Ho sakta hai 
+// class Solution {
+//     public int singleNumber(int[] nums) {
+//         int result = 0;
+
+//         for (int num : nums) {
+//             result ^= num;
+//         }
+
+//         return result;
+//     }
+// }

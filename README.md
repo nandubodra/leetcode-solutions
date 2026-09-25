@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/nandubodra/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0168-excel-sheet-column-title](https://github.com/nandubodra/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
+| [0231-power-of-two](https://github.com/nandubodra/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/nandubodra/leetcode-solutions/tree/master/0326-power-of-three) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/nandubodra/leetcode-solutions/tree/master/0137-single-number-ii) |
+| [0231-power-of-two](https://github.com/nandubodra/leetcode-solutions/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/nandubodra/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Two Pointers
 |  |
@@ -150,5 +152,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/nandubodra/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/nandubodra/leetcode-solutions/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->

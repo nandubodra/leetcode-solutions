@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/nandubodra/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/nandubodra/leetcode-solutions/tree/master/0342-power-of-four) |
+| [0372-super-pow](https://github.com/nandubodra/leetcode-solutions/tree/master/0372-super-pow) |
 | [0836-rectangle-overlap](https://github.com/nandubodra/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/nandubodra/leetcode-solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/nandubodra/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0372-super-pow](https://github.com/nandubodra/leetcode-solutions/tree/master/0372-super-pow) |
 ## Geometry
 |  |
 | ------- |
@@ -185,4 +187,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/nandubodra/leetcode-solutions/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/nandubodra/leetcode-solutions/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->

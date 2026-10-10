@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/nandubodra/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0168-excel-sheet-column-title](https://github.com/nandubodra/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
+| [0204-count-primes](https://github.com/nandubodra/leetcode-solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/nandubodra/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/nandubodra/leetcode-solutions/tree/master/0292-nim-game) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/nandubodra/leetcode-solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/0258-add-digits) |
 ## Array
 |  |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/nandubodra/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/nandubodra/leetcode-solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0169-majority-element](https://github.com/nandubodra/leetcode-solutions/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/nandubodra/leetcode-solutions/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/nandubodra/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0260-single-number-iii](https://github.com/nandubodra/leetcode-solutions/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/nandubodra/leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -272,4 +275,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/nandubodra/leetcode-solutions/tree/master/0169-majority-element) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nandubodra/leetcode-solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nandubodra/leetcode-solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nandubodra/leetcode-solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nandubodra/leetcode-solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->

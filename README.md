@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nandubodra/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/nandubodra/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/nandubodra/leetcode-solutions/tree/master/0041-first-missing-positive) |
+| [0051-n-queens](https://github.com/nandubodra/leetcode-solutions/tree/master/0051-n-queens) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/nandubodra/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/nandubodra/leetcode-solutions/tree/master/0137-single-number-ii) |
@@ -315,4 +316,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/nandubodra/leetcode-solutions/tree/master/1122-relative-sort-array) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/nandubodra/leetcode-solutions/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/nandubodra/leetcode-solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->

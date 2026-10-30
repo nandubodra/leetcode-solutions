@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/nandubodra/leetcode-solutions/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/nandubodra/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/nandubodra/leetcode-solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/nandubodra/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0168-excel-sheet-column-title](https://github.com/nandubodra/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/nandubodra/leetcode-solutions/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/nandubodra/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0168-excel-sheet-column-title](https://github.com/nandubodra/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/nandubodra/leetcode-solutions/tree/master/0344-reverse-string) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/nandubodra/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/0258-add-digits) |
 ## Number Theory
 |  |

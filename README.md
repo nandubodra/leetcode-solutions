@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/nandubodra/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/nandubodra/leetcode-solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/nandubodra/leetcode-solutions/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/nandubodra/leetcode-solutions/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/nandubodra/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0204-count-primes](https://github.com/nandubodra/leetcode-solutions/tree/master/0204-count-primes) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/nandubodra/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/nandubodra/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0051-n-queens](https://github.com/nandubodra/leetcode-solutions/tree/master/0051-n-queens) |
+| [0066-plus-one](https://github.com/nandubodra/leetcode-solutions/tree/master/0066-plus-one) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/nandubodra/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/nandubodra/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/nandubodra/leetcode-solutions/tree/master/0137-single-number-ii) |

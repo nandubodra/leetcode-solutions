@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/nandubodra/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/0258-add-digits) |
+| [1260-shift-2d-grid](https://github.com/nandubodra/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 ## Number Theory
 |  |
 | ------- |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0989-add-to-array-form-of-integer](https://github.com/nandubodra/leetcode-solutions/tree/master/0989-add-to-array-form-of-integer) |
 | [1051-height-checker](https://github.com/nandubodra/leetcode-solutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/nandubodra/leetcode-solutions/tree/master/1122-relative-sort-array) |
+| [1260-shift-2d-grid](https://github.com/nandubodra/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nandubodra/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/nandubodra/leetcode-solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nandubodra/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -397,4 +399,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/nandubodra/leetcode-solutions/tree/master/0494-target-sum) |
+## Matrix
+|  |
+| ------- |
+| [1260-shift-2d-grid](https://github.com/nandubodra/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 <!---LeetCode Topics End-->

@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0585-investments-in-2016](https://github.com/nandubodra/leetcode-solutions/tree/master/0585-investments-in-2016) |
 | [0596-classes-with-at-least-5-students](https://github.com/nandubodra/leetcode-solutions/tree/master/0596-classes-with-at-least-5-students) |
 | [1683-invalid-tweets](https://github.com/nandubodra/leetcode-solutions/tree/master/1683-invalid-tweets) |
+| [1757-recyclable-and-low-fat-products](https://github.com/nandubodra/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 ## Math
 |  |
 | ------- |

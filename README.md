@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/nandubodra/leetcode-solutions/tree/master/0584-find-customer-referee) |
 | [0585-investments-in-2016](https://github.com/nandubodra/leetcode-solutions/tree/master/0585-investments-in-2016) |
 | [0596-classes-with-at-least-5-students](https://github.com/nandubodra/leetcode-solutions/tree/master/0596-classes-with-at-least-5-students) |
+| [1148-article-views-i](https://github.com/nandubodra/leetcode-solutions/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/nandubodra/leetcode-solutions/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/nandubodra/leetcode-solutions/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/nandubodra/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |

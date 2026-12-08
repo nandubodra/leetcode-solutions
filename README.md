@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nandubodra/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nandubodra/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/nandubodra/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [2256-minimum-average-difference](https://github.com/nandubodra/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2540-minimum-common-value](https://github.com/nandubodra/leetcode-solutions/tree/master/2540-minimum-common-value) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nandubodra/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
@@ -448,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/nandubodra/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/nandubodra/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/nandubodra/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 ## Design
 |  |

@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nandubodra/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nandubodra/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3945-digit-frequency-score](https://github.com/nandubodra/leetcode-solutions/tree/master/3945-digit-frequency-score) |
+| [3959-check-good-integer](https://github.com/nandubodra/leetcode-solutions/tree/master/3959-check-good-integer) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/nandubodra/leetcode-solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## String
 |  |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/nandubodra/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/nandubodra/leetcode-solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/nandubodra/leetcode-solutions/tree/master/3360-stone-removal-game) |
+| [3959-check-good-integer](https://github.com/nandubodra/leetcode-solutions/tree/master/3959-check-good-integer) |
 ## Number Theory
 |  |
 | ------- |
